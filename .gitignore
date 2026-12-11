@@ -1,0 +1,5 @@
+build/
+build-rel/
+dist/
+tmp/
+.DS_Store
